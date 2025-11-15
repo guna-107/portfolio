@@ -36,9 +36,9 @@ export const LINKS = [
 // External links
 export const EXTRA_LINKS = {
   linkedin: "https://www.linkedin.com/in/gunapal",
-  github: "https://github.com/guna-107",
+  github: "https://github.com/gunapalg",
   resume: "/resume.pdf",
-  source_code: "https://github.com/guna-107/portfolio",
+  source_code: "https://github.com/gunapalg/portfolio",
   email: "gunapal2002@gmail.com",
 } as const;
 
@@ -82,7 +82,7 @@ export const PROJECTS_DATA = [
       "An intelligent healthcare assistant powered by AI and machine learning. Leverages AWS cloud infrastructure to deploy intelligent models for healthcare and life sciences applications. Features data analysis workflows and predictive modeling for healthcare optimization.",
     tags: ["Python", "TensorFlow", "AWS", "Machine Learning", "Healthcare AI", "Data Science"],
     imageUrl: healthmateImg,
-    projectUrl: "https://github.com/guna-107/ai-healthmate",
+    projectUrl: "https://github.com/gunapalg/ai-healthmate",
   },
   {
     title: "Syringic Acid Nanofiber Research",

@@ -5,7 +5,7 @@
   "author": {
     "name": "Gunapal G",
     "email": "gunapal2002@gmail.com",
-    "url": "https://github.com/guna-107"
+    "url": "https://github.com/gunapalg"
   },
   "description": "Gunapal is a AI programmer and AWS cloud practitioner.",
   "keywords": [
@@ -32,11 +32,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/guna-107/portfolio.git"
+    "url": "https://github.com/gunapalg/portfolio.git"
   },
-  "homepage": "https://github.com/guna-107/portfolio#readme",
+  "homepage": "https://github.com/gunapalg/portfolio#readme",
   "bugs": {
-    "url": "https://github.com/guna-107/portfolio/issues",
+    "url": "https://github.com/gunapalg/portfolio/issues",
     "email": "gunapal2002@gmail.com"
   },
   "scripts": {
