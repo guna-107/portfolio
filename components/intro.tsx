@@ -70,9 +70,8 @@ const Intro = () => {
       >
         <b className="font-bold">Hi, I&apos;m {OWNER_NAME.split(" ")[0]}.</b>{" "}
         I&apos;m a <b className="font-bold">AI and ML programmer and AWS cloud Practitioner</b> with{" "}
-        <b className="font-bold"></b> of experience. I enjoy building and training model{" "}
-        <i className="italic">sites and apps</i>. My focus is{" "}
-        <u className="underline">Tensorflow and Pytorch</u>.
+        <b className="font-bold"> interest in Healthcare project </b>. I enjoy building and training model{" "}. My focus is{" "}
+        <u className="font-bold">Artificial Intelligence and Machine Learning</u>.
       </motion.h1>
 
       <motion.div

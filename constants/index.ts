@@ -2,11 +2,7 @@ import React from "react";
 import { CgWorkAlt } from "react-icons/cg";
 import { FaReact } from "react-icons/fa";
 import { LuGraduationCap } from "react-icons/lu";
-import { SiNextdotjs } from "react-icons/si";
 
-import carhubImg from "@/public/carhub.png";
-import realtorImg from "@/public/realtor.png";
-import ecommerceImg from "@/public/ecommerce.png";
 import healthmateImg from "@/public/image.png";
 
 // Navigation links
@@ -49,13 +45,6 @@ export const EXTRA_LINKS = {
 // Data for work experience
 export const EXPERIENCES_DATA = [
   {
-    title: "In-Process Quality Assurance Trainee/Executive",
-    description:
-      "Performed in-process checks and monitored compliance with SOPs and GMP. Conducted IPQA checks including line clearance, sampling, yield reconciliation, and process monitoring. Prepared and reviewed Batch Manufacturing Records (BMR) and controlled documents. Reported deviations and assisted during regulatory and internal audits, ensuring readiness and compliance.",
-    icon: React.createElement(CgWorkAlt),
-    date: "2024 - 2025"
-  },
-  {
     title: "AWS re/Start Program - Cloud Computing & DevOps",
     description:
       "Completed intensive AWS re/Start program gaining hands-on experience with core AWS services including EC2, S3, RDS, IAM, VPC, Lambda, CloudWatch, Route 53, CloudFormation, Load Balancing, and DynamoDb. Developed proficiency in cloud computing fundamentals and DevOps practices.",
@@ -68,6 +57,13 @@ export const EXPERIENCES_DATA = [
       "Completed comprehensive AI programming training covering Python, NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, Keras, Matplotlib, and Seaborn. Gained expertise in machine learning algorithms including linear/logistic regression, feature engineering, model tuning, regularization, and deep learning (ANN, CNN, RNN, LSTM, Transfer Learning).",
     icon: React.createElement(FaReact),
     date: "2025"
+  },
+  {
+    title: "In-Process Quality Assurance Trainee/Executive",
+    description:
+      "Performed in-process checks and monitored compliance with SOPs and GMP. Conducted IPQA. Prepared and reviewed Batch Manufacturing Records (BMR) and controlled documents. Reported deviations and assisted during regulatory and internal audits, ensuring readiness and compliance.",
+    icon: React.createElement(CgWorkAlt),
+    date: "2024 - 2025"
   },
   {
     title: "B.Tech, Pharmaceutical Technology",
